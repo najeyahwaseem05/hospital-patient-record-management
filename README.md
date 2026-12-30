@@ -1,66 +1,51 @@
-Hospital Patient Record Management System
+# Hospital Patient Record Management System
 
-📌 Overview
+A C++ console program that manages patient records, an emergency queue and treatment history using data structures written from scratch.
 
-This project simulates a basic Hospital Patient Record Management System using core data structures in C++. It uses key data structures like linked lists, queues, and stacks to manage patient records, emergency room queues, and treatment history. It's designed to show how these structures work in a real-world hospital scenario.
+## Overview
 
-⚙️ Date Structures Used
+The program simulates the daily work of a small hospital. Staff can register patients, send urgent cases to an emergency queue, and record treatments that can be undone.
 
-- Linked List (for storing all patients)
+## Data structures
 
-- Queue (for emergency patients)
+| Structure | Used for |
+|---|---|
+| Linked list | Storing all patient records |
+| Queue | Emergency patients, treated in order of arrival |
+| Stack | Treatment history, with undo for the last treatment |
 
-- Stack (for treatment history)
+## Features
 
-🎯 Features
+- Add, view, search, update and delete patient records
+- Reject duplicate patient IDs
+- Add patients to the emergency queue, treat the next one, and show who is waiting
+- Assign a treatment, undo the last one, and view the treatment history
 
-- Patient Management (Linked List)
-    Add new patient records
-    
-    View all patient records
-    
-    Search by ID or name
-    
-    Update patient information
-    
-    Delete patient records
+## Tools used
 
-- Emergency Room Queue (Queue)
-    Add patient to emergency queue
-    
-    Remove (treat) the next patient
-    
-    Display current queue
+C++ with the standard library only
 
-- Treatment History (Stack)
-    Treat patient (push to treatment stack)
-    
-    Undo last treatment (pop from stack)
-    
-    View treatment history
+## What is in the repo
 
-📖 How it Works
-- Linked List:
-  Stores all patients' records.
-  
-- Emergency Queue:
-  Special queue for patients marked as emergency (added during registration).
-  
-- Treatment Stack:
-  A patient under treatment is pushed onto the stack.
-  Undoing treatment pops the latest patient.
+| Folder | Contents |
+|---|---|
+| `src/` | The full program in one file |
 
-▶️ Program Flow
-- Displays a Menu on startup.
+## How to run it
 
-- Takes user input for different operations.
+```bash
+g++ -o hospital src/hospital_management.cpp
+./hospital
+```
 
-- Appropriate confirmation or error messages shown after each operation.
+On Windows, run `hospital.exe`. Choose an option from the menu, and enter `0` to exit.
 
-- Continues running until the user chooses to Exit.
+## Team
 
-📝 Dependencies
-Uses Standard C++ Libraries
-  - iostream
-  - string
+Team project by Najeyah Waseem and Sara Imran.
 
+This is a copy of the [original team repository](https://github.com/saraimran-dev/Data-Structures-and-Algorithms-CS2011).
+
+## Course and licence
+
+CS2011 Data Structures and Algorithms, Effat University, Spring 2025. Shared for academic and portfolio use.
